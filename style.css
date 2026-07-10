@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #6ea054;
+}
+
+h1 {
+    margin: 20px;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    background: #097245;
+    color: rgb(0, 0, 0);
+    border: 2px solid #000000;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+table {
+    margin: auto;
+    border-collapse: collapse;
+    width: 80%;
+    height: 80%;
+    background: white;
+}
+
+th, td {
+    border: 2px solid #000000;
+    padding: 10px;
+    font-weight: bold;
+}
+
+th {
+    background: #097245;
+    color: white;
+}
